@@ -1,5 +1,9 @@
 # Updates to the CMIS Current Monitor project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to CMIS Current Monitor, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
